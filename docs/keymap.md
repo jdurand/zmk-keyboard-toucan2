@@ -31,8 +31,8 @@ The left-middle thumb activates Command and AERO only while it is held.
 | 1 | NUM | Hold Space |
 | 2 | SYM | Hold F or J |
 | 3 | AERO | Hold the left-middle thumb |
-| 4 | MOUSE | Touch trackpad; NUM + hold Backspace; AERO + hold Space |
-| 5 | MOVE | Hold Backspace |
+| 4 | MOVE | Hold Backspace |
+| 5 | MOUSE | Touch trackpad; NUM + hold Backspace; MOVE/AERO + hold Space |
 | 6 | ACC | Hold S or L |
 | 7 | ACCS | Hold A+S or L+semicolon together |
 | 8 | EXTRA | Hold Space+Backspace together (within 50 ms) |
@@ -59,11 +59,11 @@ Hold the two inner thumbs together, then press the indicated key.
 | --- | --- |
 | T | Control+grave |
 | G | Control+G |
-| Y | Disabled |
-| H | Mouse left |
+| H | Control+Option+Command+Space |
 | J | Mouse down |
 | K | Mouse up |
-| L | Mouse right |
+| M | Scroll up |
+| , | Scroll down |
 
 MOVE provides volume down on C, volume up on V, and mute on B.
 The thumbs have no media bindings.
@@ -71,11 +71,19 @@ Right Option in EXTRA momentarily opens SYS.
 
 ## Trackpad and mouse
 
-MOUSE is layer 4, matching the Toucan trackpad's touch processor.
+MOUSE is layer 5, matching the Toucan trackpad's touch processor.
+It takes priority over MOVE (layer 4), so holding the inner thumbs in either
+order reaches mouse controls once the layer-tap holds resolve. Pressing both
+within 50 ms instead activates EXTRA, which also provides pointer controls.
 E/D/F provide middle/right/left clicks, H/J/K/L move the cursor, and
 N/M/comma/dot scroll left/up/down/right.
 The six thumb clicks are middle/left/right, left/right/middle.
 Other keys fall through to the active typing layers.
+
+Keyboard scroll bindings on MOUSE and EXTRA use a scroll speed of 30,
+three times ZMK's default of 10, with a 400 ms acceleration ramp. This applies
+to both vertical and horizontal keyboard scrolling; trackpad scrolling uses
+its separate input processors.
 
 Trackpad gestures are configured in `toucan.dtsi`, including
 motion-to-scroll while NUM or SYM is held.

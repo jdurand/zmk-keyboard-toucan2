@@ -32,7 +32,8 @@
 - Keep H/J/K/L mapped to Left/Down/Up/Right arrow keys on MOVE.
   MOUSE and EXTRA use those positions for pointer movement via `&mmv`.
 - Preserve layer indices unless a change explicitly requires renumbering.
-  MOUSE is index 4 and is referenced by the trackpad touch processor.
+  MOVE is index 4; MOUSE is index 5 and must stay above MOVE so either thumb
+  order can access mouse controls. The trackpad touch processor uses MOUSE.
 - Check layer references, combo positions, and trackpad processors when
   changing layer access or physical key positions.
 - Accent macros target macOS Option/dead-key sequences. Preserve modifier
