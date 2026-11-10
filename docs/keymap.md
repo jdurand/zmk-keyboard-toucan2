@@ -60,12 +60,12 @@ Hold the two inner thumbs together, then press the indicated key.
 | T | Control+grave |
 | G | Control+G |
 | Y | Disabled |
-| H | Control+Option+Command+Space |
-| R | Volume up |
-| F | Volume down |
-| J | Mute |
+| H | Mouse left |
+| J | Mouse down |
+| K | Mouse up |
+| L | Mouse right |
 
-Volume up/down are vertically aligned on R/F, with mute on J.
+MOVE provides volume down on C, volume up on V, and mute on B.
 The thumbs have no media bindings.
 Right Option in EXTRA momentarily opens SYS.
 
